@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityCare Hospital</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #333; background: #f7f9fc; line-height: 1.6; }
+    header { background: #0b6e99; color: white; position: sticky; top: 0; z-index: 10; }
+    .nav { max-width: 1100px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 20px; }
+    .logo { font-size: 1.5rem; font-weight: bold; }
+    .nav a { color: white; text-decoration: none; margin-left: 16px; font-size: 0.95rem; }
+    .nav a:hover { text-decoration: underline; }
+    .hero { background: linear-gradient(135deg, #0b6e99, #17a2b8); color: white; text-align: center; padding: 80px 20px; }
+    .hero h1 { font-size: 2.4rem; margin: 0 0 10px; }
+    .btn { display: inline-block; background: white; color: #0b6e99; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; margin-top: 16px; }
+    .emergency { background: #d9534f; color: white; text-align: center; padding: 12px; font-weight: bold; }
+    section { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    section h2 { color: #0b6e99; border-bottom: 3px solid #0b6e99; display: inline-block; padding-bottom: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    .card h3 { margin-top: 0; color: #0b6e99; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; margin-top: 20px; }
+    th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #eee; }
+    th { background: #0b6e99; color: white; }
+    form { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); margin-top: 20px; }
+    .form-row { margin-bottom: 15px; }
+    label { display: block; font-weight: bold; margin-bottom: 5px; }
+    input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+    button[type="submit"] { background: #0b6e99; color: white; border: none; padding: 12px 28px; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+    button[type="submit"]:hover { background: #095a7c; }
+    .success { display: none; background: #dff0d8; color: #3c763d; padding: 15px; border-radius: 6px; margin-top: 15px; }
+    .error { color: #d9534f; font-size: 0.9rem; display: none; }
+    footer { background: #2c3e50; color: #ddd; text-align: center; padding: 25px; margin-top: 50px; }
+    @media (max-width: 600px) { .hero h1 { font-size: 1.8rem; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">🏥 CityCare Hospital</div>
+    <nav>
+      <a href="#departments">Departments</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#fees">Fees</a>
+      <a href="#book">Book Appointment</a>
+      <a href="#info">Visiting Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="emergency">🚨 Emergency? Call 108 or visit our Emergency Ward 24/7</div>
+
+<div class="hero">
+  <h1>Caring for You, Every Step of the Way</h1>
+  <p>Experienced doctors, modern facilities, and compassionate care.</p>
+  <a class="btn" href="#book">Book an Appointment</a>
+</div>
+
+<section id="departments">
+  <h2>Our Departments</h2>
+  <div class="grid">
+    <div class="card"><h3>Cardiology</h3><p>Heart care, ECG, echo, and cardiac checkups.</p></div>
+    <div class="card"><h3>Orthopedics</h3><p>Bone, joint, and spine treatment and surgery.</p></div>
+    <div class="card"><h3>Pediatrics</h3><p>Complete healthcare for infants and children.</p></div>
+    <div class="card"><h3>Gynecology</h3><p>Women's health, pregnancy, and maternity care.</p></div>
+    <div class="card"><h3>General Medicine</h3><p>Routine checkups, fever, diabetes, and more.</p></div>
+    <div class="card"><h3>Emergency</h3><p>24/7 emergency and trauma care.</p></div>
+  </div>
+</section>
+
+<section id="doctors">
+  <h2>Our Doctors</h2>
+  <div class="grid">
+    <div class="card"><h3>Dr. Anil Sharma</h3><p>Cardiologist · 15 years experience</p></div>
+    <div class="card"><h3>Dr. Meera Patel</h3><p>Orthopedic Surgeon · 12 years experience</p></div>
+    <div class="card"><h3>Dr. Rahul Verma</h3><p>Pediatrician · 10 years experience</p></div>
+    <div class="card"><h3>Dr. Sneha Iyer</h3><p>Gynecologist · 9 years experience</p></div>
+  </div>
+</section>
+
+<section id="fees">
+  <h2>Fee Structure</h2>
+  <table>
+    <tr><th>Service</th><th>Fee</th></tr>
+    <tr><td>General Physician Consultation</td><td>₹500</td></tr>
+    <tr><td>Specialist Consultation</td><td>₹800</td></tr>
+    <tr><td>Follow-up Visit (within 7 days)</td><td>₹200</td></tr>
+    <tr><td>Blood Test (basic panel)</td><td>₹600</td></tr>
+    <tr><td>X-Ray</td><td>₹400</td></tr>
+    <tr><td>ECG</td><td>₹300</td></tr>
+  </table>
+  <p><small>* Fees are indicative and may change. Please confirm at the reception.</small></p>
+</section>
+
+<section id="book">
+  <h2>Book an Appointment</h2>
+  <form id="bookingForm">
+    <div class="form-row">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+      <div class="error" id="nameError">Please enter your name.</div>
+    </div>
+    <div class="form-row">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+      <div class="error" id="phoneError">Enter a valid 10-digit phone number.</div>
+    </div>
+    <div class="form-row">
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+    </div>
+    <div class="form-row">
+      <label for="department">Department</label>
+      <select id="department" required>
+        <option value="">-- Select --</option>
+        <option>Cardiology</option>
+        <option>Orthopedics</option>
+        <option>Pediatrics</option>
+        <option>Gynecology</option>
+        <option>General Medicine</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="doctor">Preferred Doctor</label>
+      <select id="doctor">
+        <option value="">Any available doctor</option>
+        <option>Dr. Anil Sharma</option>
+        <option>Dr. Meera Patel</option>
+        <option>Dr. Rahul Verma</option>
+        <option>Dr. Sneha Iyer</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="date">Appointment Date</label>
+      <input type="date" id="date" required>
+    </div>
+    <div class="form-row">
+      <label for="time">Time Slot</label>
+      <select id="time" required>
+        <option value="">-- Select --</option>
+        <option>09:00 AM</option>
+        <option>10:00 AM</option>
+        <option>11:00 AM</option>
+        <option>12:00 PM</option>
+        <option>02:00 PM</option>
+        <option>03:00 PM</option>
+        <option>04:00 PM</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="reason">Reason for Visit (optional)</label>
+      <textarea id="reason" rows="3"></textarea>
+    </div>
+    <button type="submit">Confirm Booking</button>
+    <div class="success" id="successMsg"></div>
+  </form>
+</section>
+
+<section id="info">
+  <h2>Visiting Hours & Services</h2>
+  <div class="grid">
+    <div class="card"><h3>OPD Timings</h3><p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 9:00 AM – 1:00 PM</p></div>
+    <div class="card"><h3>Patient Visiting Hours</h3><p>Morning: 10:00 AM – 12:00 PM<br>Evening: 4:00 PM – 7:00 PM</p></div>
+    <div class="card"><h3>Pharmacy</h3><p>Open 24 hours, all days of the week.</p></div>
+    <div class="card"><h3>Insurance</h3><p>We accept major health insurance and cashless claims.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="grid">
+    <div class="card"><h3>📍 Address</h3><p>123 Health Street, Main Road, Your City</p></div>
+    <div class="card"><h3>📞 Phone</h3><p>+91 00000 00000<br>Emergency: 108</p></div>
+    <div class="card"><h3>✉️ Email</h3><p>info@citycarehospital.com</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 CityCare Hospital. All rights reserved.</p>
+</footer>
+
+<script>
+  // Prevent booking dates in the past
+  const dateInput = document.getElementById("date");
+  dateInput.min = new Date().toISOString().split("T")[0];
+
+  const form = document.getElementById("bookingForm");
+  const successMsg = document.getElementById("successMsg");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    let valid = true;
+
+    document.getElementById("nameError").style.display = name ? "none" : "block";
+    document.getElementById("phoneError").style.display = /^[0-9]{10}$/.test(phone) ? "none" : "block";
+
+    if (!name || !/^[0-9]{10}$/.test(phone)) valid = false;
+    if (!valid) return;
+
+    // Create a booking ID and save the booking in the browser
+    const booking = {
+      id: "BK" + Date.now().toString().slice(-6),
+      name: name,
+      phone: phone,
+      email: document.getElementById("email").value,
+      department: document.getElementById("department").value,
+      doctor: document.getElementById("doctor").value || "Any available",
+      date: dateInput.value,
+      time: document.getElementById("time").value,
+      reason: document.getElementById("reason").value
+    };
+
+    const bookings = JSON.parse(localStorage.getItem("bookings") || "[]");
+    bookings.push(booking);
+    localStorage.setItem("bookings", JSON.stringify(bookings));
+
+    successMsg.style.display = "block";
+    successMsg.textContent = `Thank you ${name}! Your appointment on ${booking.date} at ${booking.time} is requested. Booking ID: ${booking.id}. We will call you to confirm.`;
+
+    form.reset();
+    dateInput.min = new Date().toISOString().split("T")[0];
+  });
+</script>
+
+</body>
+</html>
